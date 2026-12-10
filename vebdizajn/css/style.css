@@ -1,0 +1,624 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+nav{
+    width: 100%;
+    padding: 16px 5%;
+    background-color: #252525;
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+}
+.logo span{
+    color: rgb(219, 36, 36);
+}
+.linkovi{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.linkovi li a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.linkovi li a:hover{
+    color: rgb(235, 72, 61);
+}
+nav button{
+    background-color: #e10600;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+nav button:hover{
+    background-color: #b30500;
+}
+.index-1 h1,
+.onama h1,
+.kupovinakarata h1,
+.kontakt h1,
+.galerija h1,
+.usluge h1{
+    animation: naslovPojava 1.2s ease-out;
+}
+@keyframes naslovPojava{
+    0%{
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.index-1{
+    text-align: center;
+}
+.index-1 h1{
+    color: #e10600;
+    font-size: 38px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+.index-1 img{
+    display: block;
+    width: 800px;
+    height: auto;
+    margin: 0 auto 25px;
+    animation: slikaAnimacija 1.5s ease;
+    transition: transform 0.4s;
+}
+@keyframes slikaAnimacija{
+    from{
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.index-1 p{
+    font-size: 20px;
+}
+.index-2{
+    width: 650px;
+    margin: 35px auto;
+    padding: 25px 35px;
+    background-color: #1c1c1c;
+    border: 1px solid #444;
+    border-radius: 10px;
+    color: white;
+}
+.index-2 h2{
+    color: #e10600;
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.index-2 ul{
+    list-style: none;
+}
+.index-2 li{
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    background-color: #292929;
+    border-radius: 5px;
+    font-size: 17px;
+    transition: 0.3s;
+}
+.index-2 li:hover{
+    background-color: #3a3a3a;
+    transform: translateX(8px);
+    border-left: 3px solid #e10600;
+}
+.index-stranica a{
+    width: fit-content;
+    margin: 25px auto;
+    text-decoration: none;
+}
+.index-dugme{
+    display: block;
+    margin: 20px auto;
+    padding: 14px 30px;
+    background-color: #e10600;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.index-dugme:hover{
+    background-color: #b30500;
+}
+.indexdolekont p{
+    text-align: center;
+    color: gray;
+    font-size: 16px;
+    margin: 20px auto;
+}
+.indexdolekont p a{
+    color: #e10600;
+    font-weight: bold;
+    text-decoration: none;
+}
+.indexdolekont p a:hover{
+    color: #ff5555;
+    text-decoration: underline;
+}
+
+.onama h1{
+    text-align: center;
+    color: #e10600;
+    font-size: 35px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+.onama-tekst p{
+    font-size: 17px;
+    padding-left: 55px;
+    padding-right: 55px;
+    text-align: justify;
+    margin-bottom: 10px;
+}
+.onama img{
+    display: block;
+    width: 450px;
+    height: auto;
+}
+.onama img:hover{
+    transition: 0.3s;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+.donji-deo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin: 30px auto;
+}
+.onama-ponuda{
+    border-left: 2px solid #e10600;
+    border-radius: 10px;
+    padding: 15px 30px;
+}
+.onama-ponuda h2{
+    color: #e10600;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.onama-ponuda ul{
+    padding-left: 25px;
+    line-height: 2;
+    font-size: 17px;
+}
+.onama-dugme {
+    padding: 15px 25px;
+    background-color: #e10600;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.onama-dugme:hover {
+    background-color: #b30500;
+}
+
+
+.usluge h1{
+    text-align: center;
+    color: #e10600;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+.usluge-opis{
+    text-align: center;
+    margin: 0 auto 30px;
+}
+.usluge-opis p{
+    font-size: 17px;
+    color: black;
+    margin-bottom: 20px;
+}
+.usluge-opis ul{
+    display: flex;
+    justify-content: center;
+    color: black;
+    gap: 30px;
+}
+.usluge h2{
+    color: #e10600;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.usluge-sadrzaj{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+.usluge-sadrzaj table{
+    width: 100%;
+    max-width: 900px;
+    border-collapse: collapse;
+    text-align: center;
+    background-color: #292929;
+}
+.usluge-sadrzaj th,
+.usluge-sadrzaj td{
+    border: 1px solid rgb(100, 100, 100);
+    padding: 15px 10px;
+    color: white;
+}
+.usluge-sadrzaj th{
+    background-color: #e10600;
+    color: white;
+}
+.usluge-sadrzaj tr:nth-child(even){
+    background-color: #383838;
+}
+.usluge a{
+    display: block;
+    width: fit-content;
+    margin: 25px auto;
+    text-decoration: none;
+}
+.usluge-dugme{
+    display: block;
+    padding: 14px 30px;
+    background-color: #e10600;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.usluge-dugme:hover{
+    background-color: #b30500;
+}
+
+
+.kupovinakarata h1{
+    text-align: center;
+    font-size: 35px;
+    letter-spacing: 2px;
+    color: #e10600;
+    margin-bottom: 10px;
+}
+.kupovinakarata h3{
+    text-align: center;
+    font-size: 20px;
+    color: black;
+    margin-bottom: 30px;
+}
+.karte form{
+    width: 100%;
+    margin: 0 auto;
+}
+.karte{
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 30px 40px;
+    color: white;
+    background-color: #1c1c1c;
+    border: 2px solid #1c1c1c;
+    border-radius: 12px;
+}
+.karte label{
+    display: inline-block;
+    margin-bottom: 8px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.karte input[type="text"],
+.karte input[type="date"],
+.karte input[type="number"],
+.karte input[type="email"],
+.karte select,
+.karte textarea{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    margin-top: 5px;
+    background-color: #292929;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+.karte input::placeholder,
+.karte textarea::placeholder{
+    color: #a0a0a0;
+}
+.karte input:focus,
+.karte select:focus,
+.karte textarea:focus{
+    border-color: #e10600;
+    box-shadow: 0 0 8px rgba(223, 7, 0, 0.3);
+}
+.karte select{
+    cursor: pointer;
+}
+.karte input[type="date"]::-webkit-calendar-picker-indicator{
+    filter: invert(1);
+    cursor: pointer;
+}
+.karte input[type="radio"],
+.karte input[type="checkbox"]{
+    accent-color: #e10600;
+    cursor: pointer;
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+.karte textarea{
+    resize: vertical;
+    min-height: 120px;
+}
+.karte input[type="submit"],
+.karte input[type="reset"]{
+    padding: 15px 25px;
+    margin-top: 10px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+.karte input[type="submit"]{
+    background-color: #e10600;
+    color: white;
+}
+.karte input[type="submit"]:hover{
+    background-color: #b30500;
+    transform: translateY(-2px);
+}
+.karte input[type="reset"]{
+    background-color: #3a3a3a;
+    color: white;
+    border: 1px solid #555;
+}
+.karte input[type="reset"]:hover{
+    background-color: gray;
+    transform: translateY(-2px);
+}
+
+
+.galerija{
+    text-align: center;
+}
+.galerija h1{
+    text-align: center;
+    position: relative;
+    font-size: 35px;
+    top: 10px;
+    margin-bottom: 20px;
+    color: #e10600;
+}
+.galerija p{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 17px
+}
+.galerija table{
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+.galerija th,
+.galerija td{
+    text-align: center;
+    padding: 10px;
+}
+.galerija img{
+    filter: grayscale(100%);
+    transition: 0.3s ease;
+}
+.galerija img:hover{
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+
+.kontakt h1{
+    text-align: center;
+    font-size: 35px;
+    letter-spacing: 2px;
+    color: #e10600;
+    margin-bottom: 10px;
+}
+.kontakt h3{
+    text-align: center;
+    font-size: 18px;
+    color: black;
+}
+.kontakt-info{
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.8;
+}
+.kontakt-info p{
+    margin: 5px 0;
+    font-size: 17px;
+}
+.kontakt-info2{
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto 40px;
+    padding: 20px 40px;
+    color: white;
+    background-color: #1c1c1c;
+    border: 1px solid #444;
+    border-radius: 12px;
+}
+.kontakt-info2 label{
+    display: block;
+    margin: 15px 0 8px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+.kontakt-info2 input[type="text"],
+.kontakt-info2 input[type="email"],
+.kontakt-info2 textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    margin-top: 5px;
+    background-color: #292929;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+.kontakt-info2 input::placeholder,
+.kontakt-info2 textarea::placeholder{
+    color: #a0a0a0;
+}
+.kontakt-info2 input:focus,
+.kontakt-info2 textarea:focus{
+    border-color: #e10600;
+    box-shadow: 0 0 8px rgba(223, 7, 0, 0.3);
+}
+.kontakt-info2 textarea{
+    min-height: 140px;
+    resize: vertical;
+}
+.kontakt-info2 input[type="submit"]{
+    display: block;
+    padding: 14px 30px;
+    margin: 20px auto 0;
+    background-color: #e10600;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+.kontakt-info2 input[type="submit"]:hover{
+    background-color: #b30500;
+    transform: translateY(-2px);
+}
+
+footer{
+    position: relative;
+    left: 5px;
+    top: 10px;
+    bottom: 0;
+    width: 100%;
+    opacity: 50%;
+}
+
+#meni-dugme{
+    display: none;
+}
+.hamburger{
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+}
+.hamburger span{
+    width: 30px;
+    height: 3px;
+    background-color: white;
+    border-radius: 3px;
+}
+@media (max-width: 1000px){
+    .nav-grupa nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .hamburger{
+        display: flex;
+    }
+    .linkovi{
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+        order: 4;
+    }
+    .linkovi li{
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+        border-top: 1px solid #444;
+    }
+    .nav-grupa nav button{
+        display: none;
+    }
+    #meni-dugme:checked ~ .linkovi{
+        display: flex;
+    }
+    .index-stranica{
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+    .index-1 {
+        width: 100%;
+        margin: 20px auto;
+    }
+    .index-1 h1{
+        font-size: 25px;
+        text-align: center;
+    }
+    .index-1 img{
+        width: 100%;
+    }
+    .index-1 p{
+        font-size: 16px;
+        text-align: center;
+    }
+    .index-2{
+        width: 100%;
+        box-sizing: border-box;
+        margin: 25px auto;
+        padding: 20px 15px;
+    }
+    .index-2 h2{
+        font-size: 20px;
+    }
+    .index-2 li{
+        font-size: 15px;
+        overflow-wrap: break-word;
+    }
+    .index-2 .kupiindex{
+        margin: 20px auto 0;
+    }
+}
